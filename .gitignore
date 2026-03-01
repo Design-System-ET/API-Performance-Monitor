@@ -1,0 +1,69 @@
+# =========================
+# Python cache
+# =========================
+__pycache__/
+*.py[cod]
+*$py.class
+
+# =========================
+# Entornos virtuales
+# =========================
+.venv/
+venv/
+env/
+ENV/
+
+# =========================
+# Build / packaging
+# =========================
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# =========================
+# Archivos generados por tu app
+# =========================
+*.csv
+metrics_*.csv
+
+# =========================
+# Logs
+# =========================
+*.log
+
+# =========================
+# IDEs (VSCode / PyCharm)
+# =========================
+.vscode/
+.idea/
+
+# =========================
+# Windows
+# =========================
+Thumbs.db
+Desktop.ini
+
+# =========================
+# Matplotlib cache
+# =========================
+.matplotlib/
+
+# =========================
+# PyQt / Qt temporales
+# =========================
+*.qrc
+*.qmlc
+
+# =========================
+# Pip temporales
+# =========================
+pip-log.txt
+pip-delete-this-directory.txt
+
+# =========================
+# Archivos temporales
+# =========================
+*.tmp
+*.temp
+*.bak
