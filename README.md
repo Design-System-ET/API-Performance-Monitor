@@ -38,7 +38,7 @@ Permite simular usuarios concurrentes, medir rendimiento de endpoints y visualiz
 ### 1️⃣ Clonar repositorio
 
 ```bash
-git clone https://github.com/TU_USUARIO/api-performance-monitor.git
+git https://github.com/Design-System-ET/API-Performance-Monitor.git
 cd api-performance-monitor
 ```
 
