@@ -5,6 +5,7 @@ import sys
 import subprocess
 import threading
 import importlib.util
+from PyQt6.QtGui import QIcon
 
 def install_requirements_with_ui():
     try:
@@ -168,6 +169,7 @@ class LoadTester(QMainWindow):
         self.seconds = 0
         self.history = []
         self.stress_mode = False
+        self.setWindowIcon(QIcon("Resource/icono.ico"))
 
         central = QWidget()
         self.setCentralWidget(central)
